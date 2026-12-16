@@ -3,7 +3,8 @@
 [Postera.su](https://postera.su) — веб-сервис для планирования, автоматизации и кросспостинга публикаций между подключёнными социальными аккаунтами.
 
 **Сайт:** https://postera.su  
-**Справка:** https://postera.su/help
+**Документация:** https://pristavw-byte.github.io/postera-scheduler/  
+**Центр помощи:** https://postera.su/help
 
 ## Возможности сервиса
 
