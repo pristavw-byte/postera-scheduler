@@ -36,6 +36,7 @@ Read [SECURITY.md](SECURITY.md) before reporting a vulnerability.
 ## Links
 
 - Product: https://postera.su
+- Public documentation (GitHub Pages): https://pristavw-byte.github.io/postera-scheduler/
 - Help and documentation: https://postera.su/help
 - Security policy: [SECURITY.md](SECURITY.md)
 
