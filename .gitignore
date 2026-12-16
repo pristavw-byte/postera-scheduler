@@ -1,0 +1,21 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.db
+*.sqlite*
+*.log
+*.dump
+*.sql
+.DS_Store
+Thumbs.db
+__pycache__/
+.venv/
+node_modules/
+dist/
+build/
+
+[executed on device: mail.postera.su (a3026019-8a7a-42cd-a214-dd77a522585c)]
