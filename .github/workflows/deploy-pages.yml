@@ -35,6 +35,10 @@ jobs:
         with:
           path: site
 
+      # GitHub's artifact listing may lag behind the upload response.
+      - name: Wait for Pages artifact indexing
+        run: sleep 10
+
       - name: Deploy documentation
         id: deployment
         uses: actions/deploy-pages@v4
