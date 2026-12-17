@@ -5,6 +5,7 @@
 **Сайт:** https://postera.su  
 **Документация:** https://pristavw-byte.github.io/postera-scheduler/  
 **Центр помощи:** https://postera.su/help
+**SEO-описание, теги и ключевые слова:** [docs/seo-description-ru.md](docs/seo-description-ru.md)
 
 ## Возможности сервиса
 
